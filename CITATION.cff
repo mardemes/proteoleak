@@ -6,6 +6,12 @@ authors:
     given-names: "Martony Demes"
     orcid: "https://orcid.org/0000-0001-5343-2219"
     affiliation: "Federal University of Piaui"
+  - family-names: "Linhares"
+    given-names: "Antonio Daniel de Souza"
+    orcid: "https://orcid.org/0009-0001-2010-2085"
+    affiliation: "SiDi/Samsung"
+version: 1.0.0
+date-released: 2026-12-30
 license: MIT
 repository-code: "https://github.com/mardemes/proteoleak"
 keywords: [data leakage, proteomics, machine learning, CPTAC, benchmark, reproducibility]

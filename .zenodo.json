@@ -1,0 +1,25 @@
+{
+  "title": "proteoleak: a controlled audit of data leakage in machine learning on clinical proteomics",
+  "description": "Python package and experiment scripts for the ProteoLeak study: a controlled audit of five data-leakage modes on the CPTAC lung adenocarcinoma cohort, with a patient-level permutation control, a cross-fold panel-stability check and the PROBE-ML reporting checklist.",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "da Silva, Martony Demes",
+      "orcid": "0000-0001-5343-2219",
+      "affiliation": "Federal University of Piaui, Brazil"
+    },
+    {
+      "name": "Linhares, Antonio Daniel de Souza",
+      "orcid": "0009-0001-2010-2085",
+      "affiliation": "SiDi/Samsung, Recife, Brazil"
+    }
+  ],
+  "keywords": [
+    "data leakage", "clinical proteomics", "machine learning",
+    "CPTAC", "cross-validation", "reproducibility", "benchmark"
+  ]
+}
